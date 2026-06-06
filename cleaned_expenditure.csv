@@ -1,0 +1,49 @@
+year,ministry,budget_allocated_cr,actual_spent_cr,utilization_pct,category
+2018,Defence,282733,280961.0,99.4,security
+2018,Railways,148528,147000.0,98.98,infrastructure
+2018,Road Transport & Highways,71000,65000.0,91.5,infrastructure
+2018,Education,85010,82590.0,97.2,social
+2018,Health & Family Welfare,54667,52800.0,96.6,social
+2018,Agriculture,57600,53000.0,92.0,agriculture
+2018,Rural Development,139002,132000.0,95.0,rural
+2018,Urban Development,41765,38000.0,91.0,urban
+2018,Science & Technology,15000,14200.0,94.7,science
+2018,Home Affairs,91334,89000.0,97.5,security
+2019,Defence,305296,303200.0,99.3,security
+2019,Railways,160000,151000.0,94.4,infrastructure
+2019,Road Transport & Highways,83000,78000.0,94.0,infrastructure
+2019,Education,94854,90000.0,94.9,social
+2019,Health & Family Welfare,63298,59000.0,93.2,social
+2019,Agriculture,138564,130000.0,93.8,agriculture
+2019,Rural Development,119115,112000.0,94.0,rural
+2019,Urban Development,50074,46000.0,91.9,urban
+2019,Science & Technology,16500,,,science
+2019,Home Affairs,103927,100000.0,96.2,security
+2020,Defence,333479,330000.0,98.9,security
+2020,Railways,161000,140000.0,86.95,infrastructure
+2020,Road Transport & Highways,91823,85000.0,92.6,infrastructure
+2020,Education,99312,88000.0,88.6,social
+2020,Health & Family Welfare,67484,65000.0,96.3,social
+2020,Agriculture,142763,138000.0,96.7,agriculture
+2020,Rural Development,122398,118000.0,96.4,rural
+2020,PMGSY,19500,17000.0,87.2,rural
+2020,Science & Technology,14951,13200.0,88.3,science
+2020,Home Affairs,115125,109000.0,94.7,security
+2021,Defence,353000,350000.0,99.2,security
+2021,Railways,213000,208000.0,97.7,infrastructure
+2021,Road Transport & Highways,108000,103000.0,95.4,infrastructure
+2021,Education,112000,104000.0,92.9,social
+2021,Health & Family Welfare,86606,82000.0,94.7,social
+2021,Agriculture,132514,128000.0,96.6,agriculture
+2021,Rural Development,138203,134000.0,96.9,rural
+2021,Science & Technology,16361,15500.0,94.7,science
+2021,Home Affairs,133092,128000.0,96.2,security
+2022,Defence,525166,,,security
+2022,Railways,240000,238000.0,99.2,infrastructure
+2022,Road Transport & Highways,199108,195000.0,98.0,infrastructure
+2022,Education,104278,99000.0,95.0,social
+2022,Health & Family Welfare,89155,86000.0,96.5,social
+2022,Agriculture,124000,120000.0,96.8,agriculture
+2022,Rural Development,157585,150000.0,95.2,rural
+2022,Science & Technology,20218,19500.0,96.4,science
+2022,Home Affairs,166547,162000.0,97.3,security

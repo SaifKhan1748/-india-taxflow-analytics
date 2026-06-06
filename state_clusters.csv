@@ -1,0 +1,27 @@
+state,development_stage,literacy_pct,per_capita_income_rs,hospital_per_lakh,gst_per_capita
+Maharashtra,Emerging,83.2,213000.0,4.75,14194.0
+Uttar Pradesh,Developing,67.7,67000.0,1.88,3377.0
+Gujarat,Emerging,85.8,195000.0,3.4,13125.0
+Tamil Nadu,Emerging,82.9,231000.0,3.94,8608.0
+Karnataka,Emerging,82.5,242000.0,4.36,11364.0
+Rajasthan,Developing,69.7,102000.0,3.69,3827.0
+West Bengal,Developing,77.1,107000.0,3.2,5200.0
+Andhra Pradesh,Developing,67.4,152000.0,3.54,8113.0
+Madhya Pradesh,Developing,73.7,95000.0,2.86,3176.0
+Telangana,Emerging,72.8,218000.0,3.25,11579.0
+Kerala,Emerging,94.0,204000.0,5.68,8000.0
+Punjab,Emerging,77.1,172000.0,4.77,7333.0
+Haryana,Emerging,76.6,241000.0,3.52,10714.0
+Bihar,Developing,63.8,52000.0,2.41,1129.0
+Odisha,Developing,73.4,89000.0,4.64,3696.0
+Chhattisgarh,Developing,71.0,102000.0,3.53,4138.0
+Jharkhand,Developing,74.3,86000.0,2.53,2436.0
+Assam,Developing,85.9,103000.0,2.5,2343.0
+Uttarakhand,Emerging,87.6,189000.0,3.93,7273.0
+Himachal Pradesh,Emerging,83.8,210000.0,4.54,5526.0
+Goa,Advanced,88.7,487000.0,12.38,23750.0
+Tripura,Emerging,87.8,107000.0,7.45,3000.0
+Manipur,Developing,79.8,94000.0,4.81,2162.0
+Mizoram,Advanced,91.6,183000.0,11.15,4462.0
+Arunachal Pradesh,Developing,66.9,175000.0,8.06,2625.0
+Sikkim,Advanced,82.2,374000.0,14.0,4571.0
